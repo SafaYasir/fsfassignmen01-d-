@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HM Burger</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body{
+            background-color: #000;
+            color: #fff;
+        }
+        /* header */
+        header{
+        padding: 20px 8% ;
+        text-align: center;
+        }
+        .logo{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .logo img{
+            width: 50px;
+            margin-bottom: 5px;
+        }
+        .loho h2{
+            font-size:18px ;
+            font-weight: 600;
+            color: #fff;
+        }
+        nav ul{
+            display: flex;
+            justify-content:center;
+            gap: 40px;
+            list-style:none ;
+            border-top:1px solid #333 ;
+            border-bottom: 1px solid #333;
+            padding:15px ;
+        }
+        nav a{
+            text-decoration:none ;
+            color:#fff ;
+            font-size: 14px;
+            font-weight:500 ;
+            letter-spacing:1px ;
+            transition:0.3s ;
+        }
+        nav a:hover{
+            color: #ff3b3b;
+        }
+        /* Hero section */
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 8%;
+            min-height: 80vh;
+        }
+        .hero-text{
+            max-width: 500px;
+        }
+        .hero-text h2{
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom:20px ;
+        }
+        .hero-text p{
+            font-size: 14px;
+            line-height: 1.7;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        .btn{
+            display: inline-block;
+            background-color: #ff3b3b;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 3px;
+            text-transform: lowercase;
+            transition: 0.3s;
+        }
+        .btn:hover{
+            background-color: #e62e2e;
+        }
+        .hero-img img{
+         width: 500px;
+         max-width: 100%;
+        }
+        /* responsive */
+        @media (max-width:900px){
+            nav ul{
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 5%;
+            }
+            .hero-text h1 {
+                font-size: 32px;
+            }
+        }
+            
+        
+    
+    </style>
+</head>
+<body>
+    <!-- navbar -->
+     <header>
+     <div class="logo">
+        <img src="burgerlogoimage.jpg" alt="logo">
+    <h2>HM Burger</h2>
+     </div>
+     <div class="logo-head">
+        <i>Foodie</i><span></span>
+     </div>
+     <nav>
+     <ul class="nav-link">
+        <a href="#" class="acive">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">MENU</a>
+        <a href="#">GALLERY</a>
+        <a href="#">REVIEWS</a>
+        <a href="#">CONTACT US</a>
+     </ul>
+     </nav>
+     </header>
+     <!-- Hero section -->
+      <section class="hero">
+        <div class="hero-text">
+            <h2>Best Burgers in town</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, quos? Quos quo quod, illo ipsa nesciunt natus voluptate totam. Tempore enim illo, saepe laborum quia reiciendis velit eveniet dignissimos vel!</p>
+            <a href="#" class="btn">Check Out Menu</a>
+        </div>
+        <div class="hero-img">
+            <img src="double cheeze.jpg" alt="cheeze burger">
+        </div>
+      </section>
+    
+</body>
+</html>
